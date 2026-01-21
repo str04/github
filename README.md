@@ -16,10 +16,10 @@
 
 ## 👨‍💻 About Me
 
-🎓 M.Sc Data Science student at NMIMS, Mumbai  
-🤖 Passionate about Data Science & AI/ML 
-📊 Interested in Machine Learning, Data Visualization & Real-world Analytics  
-🚀 Aspiring Data Scientist  
+🎓 M.Sc Data Science student at NMIMS, Mumbai <br>
+🤖 Passionate about Data Science & AI/ML <br>
+📊 Interested in Machine Learning, Data Visualization & Real-world Analytics <br>
+🚀 Aspiring Data Scientist <br>
 
 ## 💻 Tech Stack:
 
